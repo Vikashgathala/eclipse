@@ -1,0 +1,7 @@
+{
+  "name": "Eclipse '24: Witness the Totality",
+  "description": "An astronomical experience portal and guide for the Total Solar Eclipse with live countdown, interactive path of totality map, safety guidelines, and event alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

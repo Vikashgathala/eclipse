@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #131313;
+    color: #e5e2e1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', sans-serif;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+  border-left: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.glass-panel-interactive {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+  border-left: 1px solid rgba(255, 255, 255, 0.28);
+  transition: all 0.3s ease;
+}
+
+.glass-panel-interactive:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 215, 0, 0.3);
+  box-shadow: 0 0 30px rgba(90, 52, 129, 0.25);
+}
+
+.atmospheric-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(45, 0, 84, 0.35) 0%, rgba(20, 0, 40, 0.15) 45%, transparent 70%);
+}
+
+.golden-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(255, 215, 0, 0.15) 0%, transparent 65%);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.6), 0 0 45px rgba(255, 255, 255, 0.3), 0 0 80px rgba(255, 215, 0, 0.2);
+}
+
+.text-glow-subtle {
+  text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.corona-pulse {
+  animation: coronaPulse 4s ease-in-out infinite alternate;
+}
+
+@keyframes coronaPulse {
+  0% {
+    transform: scale(0.98);
+    opacity: 0.85;
+    filter: drop-shadow(0 0 25px rgba(255, 215, 0, 0.4));
+  }
+  100% {
+    transform: scale(1.02);
+    opacity: 1;
+    filter: drop-shadow(0 0 45px rgba(255, 215, 0, 0.8));
+  }
+}
